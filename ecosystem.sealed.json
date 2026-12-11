@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-automotive-audit-registry",
+  "iv": "5g7c7nHgnw2yE-Xl",
+  "authTag": "I98_XbwBVRYk6Emk34PXaQ",
+  "ciphertext": "8KMGMm34MXJJYoce805RA8u6knn5gI7kFnWj0Pe4UWQWI1o9XytbS6kcdIHn4YUqLxrAzlnIh6ycV4Nj-xw53NJKMUaQFd37S0GuUmwPUSTJLyrQp_gqY0oNSDJKs0IU-lbY1jFa21ncSS2rX6G_x8NX9Q9K5fHzMJNXfVM4eOoU5Dvu-P6UFAC0y6BcQM0muwJblZpWmPC9SC4WKjoNnXNgJ_Kdk4TEs5CoZccVgc6XRWmd6tZxXdEH4MsaZLNTBghbMOAqgV70f1oazEzh35fsC05chlQzlb47Hwq2QNg7S3npgRMoxgysYj9T3o_da4BeOcw5nVmS5ogbwLfM5SWJBsO4eiPHhsE_H02VFdmIwZWXF2gex1sQ-nDkPy_BlZjPzK_StTfIMDlX-3ZK6-vgrLRZw7G60SFSHIUK06q0w7brFDfrVvIGi3GjZy05s6REgbAtCq2JBg33G2ZZQraWLtqvOw8voFsbmoutV2yic6zQWcDYV1HzDUuMFNlH-Ng93IGsff67c1EQnoN1dssevFEOFU1YTfaTurDXZC-r_0WOXfY0Gdc67IVRRhgi2g76vtH5Vg_swyV7r4YIKkD9orkOhqd0Dnt67V04qvFl3-DhFmLI5yZ9XOVAWV5cFY4flBdWS--qXEa-JLc_ywP9xT0jqI8Imyu8MfQnXm3wCdWEdAT_rkqhj8wkRJ8rqMYabh0sDeMENw8axiqP0B8HT-UYOazTcpQ0QSAYTtfG3TuMH26obYfmGa52N8eydxn9k7v-QHA6gHTqdA",
+  "encryptedAt": "2026-12-11T05:14:40.328Z"
+}
