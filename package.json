@@ -1,5 +1,5 @@
 {
-  "name": "eco-automotive-audit-registry",
+  "name": "@eco/automotive-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
